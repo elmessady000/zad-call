@@ -1,0 +1,13 @@
+name = "zad-token"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# الإعدادات العامة (مش أسرار). الأسرار بتتحط بـ`wrangler secret put` فقط.
+[vars]
+LIVEKIT_URL = "wss://khair-zad-ve82gk5n.livekit.cloud"
+TOKEN_TTL_SECONDS = "600"
+
+# تخزين الدوائر ومفاتيحها — مجاني على Cloudflare.
+[[kv_namespaces]]
+binding = "CIRCLES"
+id = "PUT_YOUR_KV_NAMESPACE_ID_HERE"
